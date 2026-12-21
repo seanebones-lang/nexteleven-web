@@ -24,6 +24,7 @@ export default function SecurityPricingPage() {
         <h1>A clear scope.<br /><em>A clear price.</em></h1>
         <p className={styles.lead}>Know what you’re buying, what needs approval and what happens next. Start with a focused review or bring us findings that need fixing.</p>
         <p className={styles.heroNote}>USD · Written agreement before work · No payment taken on this page</p>
+        <p className={styles.heroNote}>Looking for FirstRing answering pricing instead? <Link href={{ pathname: "/frontdesk", hash: "pricing" }}>See FirstRing plans ↗</Link></p>
       </section>
       <section className={styles.section} aria-labelledby="plans-title">
         <div className={styles.sectionIntro}><p className="section-label">Choose your starting point</p><h2 id="plans-title">The work. The deliverables.<br />The boundaries.</h2></div>

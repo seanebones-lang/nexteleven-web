@@ -10,6 +10,7 @@ export function SecurityPlanCards({ detailed = false }: { detailed?: boolean }) 
       <p className={styles.price}>{plan.from && <small>From </small>}<strong>{plan.price}</strong><span>USD · {plan.cadence}</span></p>
       <p>{plan.summary}</p>
       {detailed && <><ul>{plan.includes.map(item => <li key={item}>{item}</li>)}</ul><p className={styles.boundary}>{plan.boundary}</p></>}
+      {plan.id === "deadbolt-watch" && <Link className={styles.planAction} href="/security/deadbolt-status">Public Watch status — no installs reporting yet <span aria-hidden="true">↗</span></Link>}
       {detailed ? <a className={styles.planAction} href={securityEmail(plan.name + " — project fit")}>{plan.action} <span aria-hidden="true">↗</span></a> : <Link className={styles.planAction} href={{ pathname: "/security/pricing", hash: plan.id }}>What’s included <span aria-hidden="true">↗</span></Link>}
     </article>)}
   </div>;

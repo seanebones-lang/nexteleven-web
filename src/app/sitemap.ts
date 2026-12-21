@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { portfolio } from "@/lib/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/about", "/work", "/build", "/presence", "/security", "/security/pricing", "/deadbolt", "/diagnosis", "/apps", "/frontdesk", "/referredbyai", "/answers", "/case-studies/jp-transmission"];
+  const routes = ["", "/about", "/work", "/build", "/presence", "/security", "/security/pricing", "/security/deadbolt-status", "/deadbolt", "/diagnosis", "/apps", "/frontdesk", "/referredbyai", "/answers", "/case-studies/jp-transmission"];
   return [
     ...routes.map((route) => ({
       url: `https://www.nexteleven.dev${route}`,

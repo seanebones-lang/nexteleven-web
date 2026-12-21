@@ -13,5 +13,10 @@ const nextConfig: NextConfig = { reactStrictMode: true, typedRoutes: true, power
   { source: "/services", destination: "/build", permanent: true },
   { source: "/websites", destination: "/presence", permanent: true },
   { source: "/contact", destination: "/build#start", permanent: true },
+  { source: "/firstring", destination: "/frontdesk", permanent: true },
+  { source: "/first-ring", destination: "/frontdesk", permanent: true },
+  { source: "/pricing", destination: "/security/pricing", permanent: true },
+  { source: "/spend-leak-review", destination: "/diagnosis", permanent: true },
+  { source: "/deadbolt/status", destination: "/security/deadbolt-status", permanent: true },
 ]; } };
 export default nextConfig;
