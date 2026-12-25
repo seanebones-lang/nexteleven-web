@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     question: "Does NextEleven offer AI receptionists for local service businesses?",
-    answer: "FirstRing is NextEleven's managed AI front desk for businesses such as auto repair shops and home-service teams. It can answer calls, capture messages, handle agreed booking paths and send summaries. The published starting price is $179/month plus setup; a public demonstration line is available.",
+    answer: "FirstRing is NextEleven's managed AI front desk for businesses such as auto repair shops and home-service teams. It can answer calls, capture messages, handle agreed booking paths and send summaries. Plans start at $49/month plus $199 setup (Starter, 100 minutes); Base is $179/month and Premier is $229/month. A public demonstration line is available.",
     href: "/frontdesk", label: "Listen to FirstRing and review pricing",
   },
   {

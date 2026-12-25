@@ -59,7 +59,7 @@ export default function BuildPage() {
             <Link className="firstring-feature-primary" href="/frontdesk">Explore FirstRing &amp; pricing <span aria-hidden="true">↗</span></Link>
             <a className="firstring-feature-secondary" href="tel:+18175465305">Call Amy&rsquo;s live demo <span aria-hidden="true">↗</span></a>
           </div>
-          <p className="firstring-feature-price">From <strong>$179/month</strong> plus one-time setup. Standard and Premier options available.</p>
+          <p className="firstring-feature-price">From <strong>$49/month</strong> plus $199 setup. Starter, Base and Premier options available.</p>
         </div>
         <div className="firstring-feature-showcase" aria-label="FirstRing demonstration call and example summary">
           <div className="firstring-showcase-header">

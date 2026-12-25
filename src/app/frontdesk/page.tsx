@@ -266,7 +266,7 @@ export default function FrontDeskPage() {
             <p className={styles.proofCardText}>
               We run our own business on it. NextEleven&rsquo;s own line —{" "}
               <a className={styles.inlineLink} href="tel:+18178031967">(817) 803-1967</a>{" "}
-              — is answered by the same front desk. Call us and you&rsquo;ll hear it working.
+              — is answered by Sybil, the same front desk. Call us and you&rsquo;ll hear her working.
             </p>
           </div>
         </div>
@@ -638,7 +638,7 @@ export default function FrontDeskPage() {
               <a className={styles.planCta} href="#setup" data-plan="starter">Choose Starter →</a>
             </article>
             <article className={styles.priceCard}>
-              <p className={styles.priceName}>STANDARD</p>
+              <p className={styles.priceName}>BASE</p>
               <p className={styles.priceBig}>$179<span>/month</span></p>
               <p className={styles.planIntro}>Everything you need to stop sending customers to voicemail.</p>
               <ul className={styles.planFeatures}>
@@ -649,14 +649,14 @@ export default function FrontDeskPage() {
                 <li><CheckIcon /> Managed setup and ongoing support</li>
               </ul>
               <p className={styles.planFootnote}>One-time setup: $499 standalone — less bundled, free on the care plan (see setup options below). Optional text summaries: +$19.99/month.</p>
-              <a className={styles.planCta} href="#setup" data-plan="standard">Choose Standard →</a>
+              <a className={styles.planCta} href="#setup" data-plan="base">Choose Base →</a>
             </article>
             <article className={styles.priceCardFeatured}>
               <p className={styles.priceName}>PREMIER · MORE WAYS TO STAY IN THE LOOP</p>
               <p className={styles.priceBig}>$229<span>/month</span></p>
-              <p className={styles.planIntro}>Everything in Standard, plus the extras for a more connected front desk.</p>
+              <p className={styles.planIntro}>Everything in Base, plus the extras for a more connected front desk.</p>
               <ul className={styles.planFeatures}>
-                <li><CheckIcon /> Everything included in Standard</li>
+                <li><CheckIcon /> Everything included in Base</li>
                 <li><CheckIcon /> Text-message call summaries included</li>
                 <li><CheckIcon /> Branded outbound caller ID, where supported</li>
                 <li><CheckIcon /> Phone number registration and verification support</li>
@@ -692,7 +692,7 @@ export default function FrontDeskPage() {
           </div>
           <p className={styles.pricingNote}><strong>One extra booked job a month typically covers the plan</strong> — and the calls FirstRing catches are the ones that used to ring out to voicemail.</p>
           <p className={styles.pricingNote}>No per-minute billing on these plans. Need to keep answering some calls yourself? We can set up forwarding for missed calls or after hours.</p>
-          <p className={styles.pricingNote}>Fine print: unlimited answering for normal business use under a fair-use budget (~750 min/mo on Standard, ~950 min/mo on Premier; Starter includes 100 min). No per-minute charges, ever, and nobody gets cut off mid-call. If a business regularly runs past its budget, we talk with the owner about the right tier for their volume — that conversation is the whole mechanism, never a surprise charge. Nothing for you to set up or maintain — no dashboard, we handle everything. Service runs on carrier and provider networks; outages on their side can pause answering until they restore it.</p>
+          <p className={styles.pricingNote}>Fine print: unlimited answering for normal business use under a fair-use budget (~750 min/mo on Base, ~950 min/mo on Premier; Starter includes 100 min). No per-minute charges, ever, and nobody gets cut off mid-call. If a business regularly runs past its budget, we talk with the owner about the right tier for their volume — that conversation is the whole mechanism, never a surprise charge. Nothing for you to set up or maintain — no dashboard, we handle everything. Service runs on carrier and provider networks; outages on their side can pause answering until they restore it.</p>
         </div>
       </section>
 
@@ -764,11 +764,11 @@ export default function FrontDeskPage() {
           <h2 className={styles.sectionTitle}>The Premier extras.</h2>
           <p className={styles.sectionLede}>
             These three come together in Premier at $229/mo. The first one — text-message
-            summaries — can also be added to Standard on its own, for $19.99/mo.
+            summaries — can also be added to Base on its own, for $19.99/mo.
           </p>
           <ul className={styles.extras}>
             <li className={styles.extra}>
-              <p className={styles.extraTag}>Premier · or +$19.99/mo on Standard</p>
+              <p className={styles.extraTag}>Premier · or +$19.99/mo on Base</p>
               <p className={styles.extraTitle}>Text-message call summaries</p>
               <p className={styles.extraText}>
                 Every call summary lands on your phone as a text, the moment the call ends.
@@ -911,7 +911,7 @@ export default function FrontDeskPage() {
               <summary>What happens if I go past my minutes?</summary>
               <p className={styles.faqAnswer}>
                 Nothing with a meter on it. There are no per-minute charges — ever — and no
-                caller is cut off mid-call. Starter includes 100 minutes a month; Standard and
+                caller is cut off mid-call. Starter includes 100 minutes a month; Base and
                 Premier run on fair-use budgets of about 750 and 950 minutes. If your shop
                 regularly runs past its budget, we talk with you about the right tier for your
                 volume — that conversation is the whole mechanism, never a surprise charge.
@@ -1009,7 +1009,7 @@ export default function FrontDeskPage() {
                 <option value="not_sure">Not sure yet — help me choose</option>
                 <option value="pilot">Pilot · $29 one-time — the bookable first step</option>
                 <option value="starter">Starter · $49/month</option>
-                <option value="standard">Standard · $179/month</option>
+                <option value="base">Base · $179/month</option>
                 <option value="premier">Premier · $229/month</option>
               </select>
             </label>
